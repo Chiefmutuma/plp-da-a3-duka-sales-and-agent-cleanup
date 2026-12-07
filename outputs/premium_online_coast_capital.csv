@@ -1,0 +1,87 @@
+order_id,order_date,branch,channel,product,category,unit_price,quantity,revenue,month,weekday,is_weekend,price_band
+ORD0017,2026-01-01,Nairobi,Online,Laptop Basic,Computers,45000,3,135000,January,Thursday,False,Premium
+ORD0022,2026-05-11,Nairobi,Online,Laptop Basic,Computers,45000,2,90000,May,Monday,False,Premium
+ORD0037,2026-01-03,Nairobi,Online,Smart TV 43,TV & Audio,38000,1,38000,January,Saturday,True,Premium
+ORD0053,2026-02-25,Nairobi,Online,Laptop Basic,Computers,45000,3,135000,February,Wednesday,False,Premium
+ORD0057,2026-04-28,Nairobi,Online,Smart TV 43,TV & Audio,38000,1,38000,April,Tuesday,False,Premium
+ORD0068,2026-05-01,Nairobi,Online,Laptop Pro,Computers,85000,2,170000,May,Friday,False,Premium
+ORD0076,2026-01-27,Mombasa,Online,Smart TV 43,TV & Audio,38000,1,38000,January,Tuesday,False,Premium
+ORD0079,2026-03-04,Mombasa,Online,Smartphone A,Phones,32000,2,64000,March,Wednesday,False,Premium
+ORD0086,2026-04-12,Nairobi,Online,Smart TV 43,TV & Audio,38000,2,76000,April,Sunday,True,Premium
+ORD0089,2026-02-04,Mombasa,Online,Smart TV 43,TV & Audio,38000,1,38000,February,Wednesday,False,Premium
+ORD0100,2026-06-11,Mombasa,Online,Smart TV 43,TV & Audio,38000,1,38000,June,Thursday,False,Premium
+ORD0107,2026-02-22,Mombasa,Online,Smart TV 43,TV & Audio,38000,2,76000,February,Sunday,True,Premium
+ORD0109,2026-02-25,Nairobi,Online,Smart TV 43,TV & Audio,38000,1,38000,February,Wednesday,False,Premium
+ORD0117,2026-05-29,Nairobi,Online,Smartphone A,Phones,32000,1,32000,May,Friday,False,Premium
+ORD0123,2026-03-23,Nairobi,Online,Laptop Pro,Computers,85000,3,255000,March,Monday,False,Premium
+ORD0124,2026-05-31,Mombasa,Online,Laptop Pro,Computers,85000,4,340000,May,Sunday,True,Premium
+ORD0144,2026-06-02,Nairobi,Online,Laptop Pro,Computers,85000,1,85000,June,Tuesday,False,Premium
+ORD0147,2026-05-29,Mombasa,Online,Smartphone A,Phones,32000,1,32000,May,Friday,False,Premium
+ORD0169,2026-01-29,Mombasa,Online,Smartphone A,Phones,32000,1,32000,January,Thursday,False,Premium
+ORD0190,2026-02-01,Nairobi,Online,Laptop Pro,Computers,85000,1,85000,February,Sunday,True,Premium
+ORD0214,2026-03-07,Nairobi,Online,Laptop Basic,Computers,45000,4,180000,March,Saturday,True,Premium
+ORD0219,2026-05-11,Nairobi,Online,Smart TV 43,TV & Audio,38000,3,114000,May,Monday,False,Premium
+ORD0231,2026-06-20,Nairobi,Online,Smartphone A,Phones,32000,1,32000,June,Saturday,True,Premium
+ORD0239,2026-06-13,Nairobi,Online,Laptop Basic,Computers,45000,1,45000,June,Saturday,True,Premium
+ORD0245,2026-05-24,Nairobi,Online,Smartphone A,Phones,32000,2,64000,May,Sunday,True,Premium
+ORD0255,2026-04-13,Mombasa,Online,Smart TV 43,TV & Audio,38000,3,114000,April,Monday,False,Premium
+ORD0268,2026-05-24,Nairobi,Online,Smartphone A,Phones,32000,3,96000,May,Sunday,True,Premium
+ORD0280,2026-02-24,Nairobi,Online,Laptop Basic,Computers,45000,1,45000,February,Tuesday,False,Premium
+ORD0292,2026-05-07,Mombasa,Online,Laptop Pro,Computers,85000,1,85000,May,Thursday,False,Premium
+ORD0302,2026-03-23,Nairobi,Online,Laptop Pro,Computers,85000,1,85000,March,Monday,False,Premium
+ORD0306,2026-05-07,Mombasa,Online,Laptop Pro,Computers,85000,1,85000,May,Thursday,False,Premium
+ORD0319,2026-04-30,Mombasa,Online,Smartphone A,Phones,32000,3,96000,April,Thursday,False,Premium
+ORD0331,2026-05-04,Mombasa,Online,Laptop Pro,Computers,85000,3,255000,May,Monday,False,Premium
+ORD0336,2026-06-19,Mombasa,Online,Laptop Basic,Computers,45000,1,45000,June,Friday,False,Premium
+ORD0354,2026-05-23,Mombasa,Online,Laptop Basic,Computers,45000,4,180000,May,Saturday,True,Premium
+ORD0368,2026-04-05,Mombasa,Online,Smartphone A,Phones,32000,1,32000,April,Sunday,True,Premium
+ORD0381,2026-06-07,Mombasa,Online,Smartphone A,Phones,32000,1,32000,June,Sunday,True,Premium
+ORD0389,2026-04-23,Nairobi,Online,Smart TV 43,TV & Audio,38000,5,190000,April,Thursday,False,Premium
+ORD0392,2026-05-24,Nairobi,Online,Laptop Basic,Computers,45000,1,45000,May,Sunday,True,Premium
+ORD0404,2026-03-25,Nairobi,Online,Smartphone A,Phones,32000,1,32000,March,Wednesday,False,Premium
+ORD0407,2026-06-22,Mombasa,Online,Laptop Pro,Computers,85000,1,85000,June,Monday,False,Premium
+ORD0419,2026-05-30,Mombasa,Online,Smartphone A,Phones,32000,1,32000,May,Saturday,True,Premium
+ORD0428,2026-01-13,Nairobi,Online,Smartphone A,Phones,32000,1,32000,January,Tuesday,False,Premium
+ORD0432,2026-02-19,Mombasa,Online,Smartphone A,Phones,32000,5,160000,February,Thursday,False,Premium
+ORD0435,2026-05-14,Mombasa,Online,Smartphone A,Phones,32000,1,32000,May,Thursday,False,Premium
+ORD0438,2026-06-10,Mombasa,Online,Laptop Pro,Computers,85000,1,85000,June,Wednesday,False,Premium
+ORD0456,2026-01-25,Nairobi,Online,Smartphone A,Phones,32000,1,32000,January,Sunday,True,Premium
+ORD0490,2026-06-15,Nairobi,Online,Smartphone A,Phones,32000,1,32000,June,Monday,False,Premium
+ORD0509,2026-03-05,Mombasa,Online,Laptop Basic,Computers,45000,2,90000,March,Thursday,False,Premium
+ORD0511,2026-02-19,Nairobi,Online,Laptop Basic,Computers,45000,3,135000,February,Thursday,False,Premium
+ORD0573,2026-03-10,Nairobi,Online,Smart TV 43,TV & Audio,38000,2,76000,March,Tuesday,False,Premium
+ORD0574,2026-05-09,Nairobi,Online,Smart TV 43,TV & Audio,38000,4,152000,May,Saturday,True,Premium
+ORD0578,2026-05-08,Mombasa,Online,Smartphone A,Phones,32000,4,128000,May,Friday,False,Premium
+ORD0584,2026-02-21,Nairobi,Online,Smart TV 43,TV & Audio,38000,2,76000,February,Saturday,True,Premium
+ORD0598,2026-05-01,Nairobi,Online,Laptop Basic,Computers,45000,2,90000,May,Friday,False,Premium
+ORD0600,2026-06-23,Nairobi,Online,Smartphone A,Phones,32000,4,128000,June,Tuesday,False,Premium
+ORD0630,2026-05-01,Nairobi,Online,Laptop Pro,Computers,85000,2,170000,May,Friday,False,Premium
+ORD0642,2026-03-04,Nairobi,Online,Laptop Basic,Computers,45000,1,45000,March,Wednesday,False,Premium
+ORD0654,2026-01-28,Mombasa,Online,Laptop Basic,Computers,45000,2,90000,January,Wednesday,False,Premium
+ORD0675,2026-04-17,Nairobi,Online,Laptop Basic,Computers,45000,1,45000,April,Friday,False,Premium
+ORD0679,2026-05-26,Mombasa,Online,Smartphone A,Phones,32000,1,32000,May,Tuesday,False,Premium
+ORD0684,2026-01-16,Nairobi,Online,Smart TV 43,TV & Audio,38000,2,76000,January,Friday,False,Premium
+ORD0701,2026-02-02,Nairobi,Online,Laptop Basic,Computers,45000,3,135000,February,Monday,False,Premium
+ORD0708,2026-02-11,Mombasa,Online,Smart TV 43,TV & Audio,38000,2,76000,February,Wednesday,False,Premium
+ORD0715,2026-01-06,Nairobi,Online,Smartphone A,Phones,32000,2,64000,January,Tuesday,False,Premium
+ORD0729,2026-01-15,Mombasa,Online,Smart TV 43,TV & Audio,38000,2,76000,January,Thursday,False,Premium
+ORD0773,2026-01-02,Nairobi,Online,Smart TV 43,TV & Audio,38000,1,38000,January,Friday,False,Premium
+ORD0791,2026-05-04,Mombasa,Online,Smartphone A,Phones,32000,1,32000,May,Monday,False,Premium
+ORD0806,2026-05-13,Nairobi,Online,Laptop Basic,Computers,45000,2,90000,May,Wednesday,False,Premium
+ORD0825,2026-04-04,Mombasa,Online,Smartphone A,Phones,32000,3,96000,April,Saturday,True,Premium
+ORD0827,2026-03-17,Nairobi,Online,Laptop Pro,Computers,85000,4,340000,March,Tuesday,False,Premium
+ORD0830,2026-04-27,Nairobi,Online,Laptop Pro,Computers,85000,3,255000,April,Monday,False,Premium
+ORD0838,2026-06-06,Nairobi,Online,Smartphone A,Phones,32000,1,32000,June,Saturday,True,Premium
+ORD0841,2026-02-07,Nairobi,Online,Smart TV 43,TV & Audio,38000,2,76000,February,Saturday,True,Premium
+ORD0850,2026-04-02,Nairobi,Online,Smartphone A,Phones,32000,1,32000,April,Thursday,False,Premium
+ORD0853,2026-01-04,Mombasa,Online,Laptop Basic,Computers,45000,2,90000,January,Sunday,True,Premium
+ORD0872,2026-01-22,Mombasa,Online,Smart TV 43,TV & Audio,38000,1,38000,January,Thursday,False,Premium
+ORD0873,2026-03-21,Nairobi,Online,Smart TV 43,TV & Audio,38000,1,38000,March,Saturday,True,Premium
+ORD0877,2026-06-28,Mombasa,Online,Smartphone A,Phones,32000,1,32000,June,Sunday,True,Premium
+ORD0888,2026-06-13,Mombasa,Online,Laptop Basic,Computers,45000,1,45000,June,Saturday,True,Premium
+ORD0929,2026-03-26,Nairobi,Online,Smart TV 43,TV & Audio,38000,3,114000,March,Thursday,False,Premium
+ORD0931,2026-03-09,Nairobi,Online,Laptop Pro,Computers,85000,3,255000,March,Monday,False,Premium
+ORD0945,2026-06-25,Nairobi,Online,Smartphone A,Phones,32000,1,32000,June,Thursday,False,Premium
+ORD0953,2026-01-16,Mombasa,Online,Laptop Pro,Computers,85000,1,85000,January,Friday,False,Premium
+ORD0962,2026-03-23,Nairobi,Online,Laptop Basic,Computers,45000,4,180000,March,Monday,False,Premium
+ORD0990,2026-01-05,Nairobi,Online,Smart TV 43,TV & Audio,38000,2,76000,January,Monday,False,Premium
